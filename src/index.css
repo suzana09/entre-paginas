@@ -13,7 +13,129 @@ body {
   font-family: 'Cormorant Garamond', serif;
 }
 
-button {
-  cursor: pointer;
-  font-family: inherit;
+/* PÁGINA INICIAL */
+
+.pagina-inicial {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+
+/* CABEÇALHO */
+
+.cabecalho {
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.cabecalho h1 {
+  font-family: 'UnifrakturMaguntia', cursive;
+  font-size: 65px;
+  font-weight: normal;
+  color: #30271F;
+}
+
+.cabecalho p {
+  font-size: 21px;
+  color: #75583D;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+  flex: 1;
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+
+  background:
+    linear-gradient(
+      rgba(33, 29, 25, 0.55),
+      rgba(33, 29, 25, 0.55)
+    ),
+    url('https://images.unsplash.com/photo-1507842217343-583bb7270b66')
+    center/cover no-repeat;
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+  max-width: 750px;
+  color: #F4EBDD;
+}
+
+.conteudo h2 {
+  font-size: 54px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.conteudo p {
+  font-size: 23px;
+  line-height: 1.5;
+  margin-bottom: 35px;
+}
+
+/* BOTÃO */
+
+.botao-descobrir {
+  background-color: #9A805A;
+  color: #FFFFFF;
+  border: 1px solid #C5A878;
+  padding: 14px 38px;
+  font-size: 20px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.botao-descobrir:hover {
+  background-color: #75583D;
+  transform: translateY(-3px);
+}
+
+/* RODAPÉ */
+
+.rodape {
+  text-align: center;
+  padding: 22px;
+  color: #75583D;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+  .cabecalho h1 {
+    font-size: 48px;
+  }
+
+  .cabecalho p {
+    font-size: 17px;
+  }
+
+  .apresentacao {
+    min-height: 500px;
+    padding: 35px 20px;
+  }
+
+  .conteudo h2 {
+    font-size: 38px;
+  }
+
+  .conteudo p {
+    font-size: 19px;
+  }
+
+  .botao-descobrir {
+    font-size: 18px;
+  }
+
+}
+
