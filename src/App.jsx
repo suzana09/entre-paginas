@@ -1,5 +1,7 @@
+l
+import { Routes, Route, Link } from 'react-router-dom';
 
-function App() {
+function PaginaInicial() {
   return (
     <div className="pagina-inicial">
 
@@ -9,7 +11,6 @@ function App() {
       </header>
 
       <main className="apresentacao">
-
         <div className="conteudo">
           <h2>Descubra seu próximo personagem</h2>
 
@@ -19,11 +20,10 @@ function App() {
             histórias que combinam com você.
           </p>
 
-          <button className="botao-descobrir">
+          <Link to="/biblioteca" className="botao-descobrir">
             Descobrir livros
-          </button>
+          </Link>
         </div>
-
       </main>
 
       <footer className="rodape">
@@ -34,5 +34,36 @@ function App() {
   );
 }
 
-export default App;
+function Biblioteca() {
+  return (
+    <div className="pagina-biblioteca">
+      <header className="cabecalho">
+        <h1>Entre Páginas</h1>
+        <p>Bem-vindo à biblioteca virtual.</p>
+      </header>
 
+      <main className="conteudo-biblioteca">
+        <h2>Um lugar para encontrar histórias</h2>
+        <p>
+          Explore novos universos, descubra livros
+          e compartilhe experiências.
+        </p>
+      </main>
+
+      <Link to="/" className="botao-descobrir">
+        Voltar ao início
+      </Link>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<PaginaInicial />} />
+      <Route path="/biblioteca" element={<Biblioteca />} />
+    </Routes>
+  );
+}
+
+export default App;
