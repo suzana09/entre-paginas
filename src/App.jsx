@@ -1,18 +1,22 @@
-function  App(){
-  return(
+function App() {
+  return (
     <div>
-      <header>
-        <h1>Entre Páginas</h1>
-        <p> Um universo de historias espera por voce</p>
-      </header>
+      <h1>Entre Páginas</h1>
+      <p>Um universo de histórias espera por você.</p>
 
       <main>
-        <h2> Descubra seu proximo personagem</h2>
-        <p> Encontre livros, explore novos mundos e descubra historias que combinam com voce</p>
-      <button>Descobrir livros</button>
+        <h2>Descubra seu próximo personagem</h2>
+
+        <p>
+          Encontre livros, explore novos mundos,
+          conecte-se com seus amigos e descubra
+          histórias que combinam com você.
+        </p>
+
+        <button>Descobrir livros</button>
       </main>
     </div>
-  )
+  );
 }
 
 export default App;
