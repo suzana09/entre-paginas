@@ -1,22 +1,38 @@
+
 function App() {
   return (
-    <div>
-      <h1>Entre Páginas</h1>
-      <p>Um universo de histórias espera por você.</p>
+    <div className="pagina-inicial">
 
-      <main>
-        <h2>Descubra seu próximo personagem</h2>
+      <header className="cabecalho">
+        <h1>Entre Páginas</h1>
+        <p>Um universo de histórias espera por você.</p>
+      </header>
 
-        <p>
-          Encontre livros, explore novos mundos,
-          conecte-se com seus amigos e descubra
-          histórias que combinam com você.
-        </p>
+      <main className="apresentacao">
 
-        <button>Descobrir livros</button>
+        <div className="conteudo">
+          <h2>Descubra seu próximo personagem</h2>
+
+          <p>
+            Encontre livros, explore novos mundos,
+            conecte-se com seus amigos e descubra
+            histórias que combinam com você.
+          </p>
+
+          <button className="botao-descobrir">
+            Descobrir livros
+          </button>
+        </div>
+
       </main>
+
+      <footer className="rodape">
+        <p>Cada livro é uma nova jornada.</p>
+      </footer>
+
     </div>
   );
 }
 
 export default App;
+
