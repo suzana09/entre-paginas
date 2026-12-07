@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap');
 
 * {
@@ -7,10 +6,19 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: #EEE4D1;
   color: #211D19;
   font-family: 'Cormorant Garamond', serif;
+}
+
+button,
+input {
+  font-family: inherit;
 }
 
 /* PÁGINA INICIAL */
@@ -20,8 +28,6 @@ body {
   display: flex;
   flex-direction: column;
 }
-
-/* CABEÇALHO */
 
 .cabecalho {
   text-align: center;
@@ -42,8 +48,6 @@ body {
   letter-spacing: 1px;
 }
 
-/* APRESENTAÇÃO */
-
 .apresentacao {
   flex: 1;
   min-height: 550px;
@@ -62,8 +66,6 @@ body {
     center/cover no-repeat;
 }
 
-/* CONTEÚDO */
-
 .conteudo {
   max-width: 750px;
   color: #F4EBDD;
@@ -81,15 +83,15 @@ body {
   margin-bottom: 35px;
 }
 
-/* BOTÃO */
-
 .botao-descobrir {
+  display: inline-block;
   background-color: #9A805A;
   color: #FFFFFF;
   border: 1px solid #C5A878;
   padding: 14px 38px;
   font-size: 20px;
   border-radius: 3px;
+  text-decoration: none;
   transition: 0.3s;
 }
 
@@ -97,8 +99,6 @@ body {
   background-color: #75583D;
   transform: translateY(-3px);
 }
-
-/* RODAPÉ */
 
 .rodape {
   text-align: center;
@@ -108,10 +108,224 @@ body {
   letter-spacing: 1px;
 }
 
-/* CELULARES */
+/* PÁGINA DA BIBLIOTECA */
+
+.pagina-biblioteca {
+  min-height: 100vh;
+  background-color: #F4EBDD;
+}
+
+/* MENU */
+
+.topo-biblioteca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 8%;
+  border-bottom: 1px solid #D8C8AD;
+}
+
+.topo-biblioteca h1 {
+  font-family: 'UnifrakturMaguntia', cursive;
+  font-size: 38px;
+  font-weight: normal;
+  color: #30271F;
+}
+
+.topo-biblioteca nav {
+  display: flex;
+  gap: 30px;
+}
+
+.topo-biblioteca nav a {
+  text-decoration: none;
+  color: #493A2D;
+  font-size: 19px;
+  transition: 0.3s;
+}
+
+.topo-biblioteca nav a:hover {
+  color: #9A805A;
+}
+
+/* BOAS-VINDAS */
+
+.boas-vindas {
+  text-align: center;
+  padding: 85px 20px 75px;
+  background-color: #EEE4D1;
+}
+
+.pequeno-titulo,
+.titulo-secao > p {
+  color: #9A805A;
+  font-size: 15px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.boas-vindas h2 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #30271F;
+  margin-bottom: 15px;
+}
+
+.boas-vindas > p:not(.pequeno-titulo) {
+  font-size: 21px;
+  color: #75583D;
+  margin-bottom: 30px;
+}
+
+.boas-vindas input {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 20px;
+  border: 1px solid #C9B99D;
+  background-color: #F9F5ED;
+  color: #30271F;
+  font-size: 18px;
+  outline: none;
+  border-radius: 3px;
+}
+
+.boas-vindas input:focus {
+  border-color: #9A805A;
+}
+
+.boas-vindas input::placeholder {
+  color: #9B8B76;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+
+.titulo-secao {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titulo-secao h2 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #30271F;
+}
+
+/* LIVROS */
+
+.historias {
+  padding: 75px 8%;
+}
+
+.livros {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  flex-wrap: wrap;
+}
+
+.livro {
+  width: 190px;
+  text-align: center;
+}
+
+.livro img {
+  width: 180px;
+  height: 265px;
+  object-fit: cover;
+  box-shadow: 4px 5px 12px rgba(33, 29, 25, 0.18);
+  transition: 0.3s;
+}
+
+.livro img:hover {
+  transform: translateY(-6px);
+}
+
+.livro h3 {
+  font-size: 22px;
+  margin-top: 15px;
+  color: #30271F;
+}
+
+.livro p {
+  font-size: 18px;
+  color: #80694E;
+  margin-top: 5px;
+}
+
+/* RECURSOS */
+
+.explorar {
+  padding: 75px 8%;
+  background-color: #E9DECA;
+}
+
+.recursos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.recurso {
+  padding: 30px 22px;
+  background-color: #F4EBDD;
+  border: 1px solid #D7C7AB;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.recurso:hover {
+  transform: translateY(-5px);
+  border-color: #9A805A;
+}
+
+.recurso h3 {
+  font-size: 25px;
+  color: #493A2D;
+  margin-bottom: 12px;
+}
+
+.recurso p {
+  font-size: 18px;
+  line-height: 1.4;
+  color: #75583D;
+}
+
+/* ADAPTAÇÕES */
+
+.adaptacoes {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.adaptacoes > p {
+  font-size: 21px;
+  color: #75583D;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+  .topo-biblioteca {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .topo-biblioteca nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .recursos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .livros {
+    gap: 35px;
+  }
+}
 
 @media (max-width: 600px) {
-
   .cabecalho h1 {
     font-size: 48px;
   }
@@ -133,9 +347,35 @@ body {
     font-size: 19px;
   }
 
-  .botao-descobrir {
+  .boas-vindas {
+    padding: 60px 20px;
+  }
+
+  .boas-vindas h2 {
+    font-size: 36px;
+  }
+
+  .boas-vindas > p:not(.pequeno-titulo) {
     font-size: 18px;
   }
 
-}
+  .titulo-secao h2 {
+    font-size: 31px;
+  }
 
+  .recursos {
+    grid-template-columns: 1fr;
+  }
+
+  .livros {
+    gap: 40px;
+  }
+
+  .livro {
+    width: 100%;
+  }
+
+  .adaptacoes {
+    padding: 55px 20px;
+  }
+}
