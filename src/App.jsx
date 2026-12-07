@@ -10,7 +10,7 @@ const livros = [
     autor: 'J. K. Rowling',
     genero: 'Fantasia',
     descricao: 'Um garoto descobre que pertence a um mundo mágico e começa uma jornada cheia de descobertas.',
-    capa: 'https://covers.openlibrary.org/b/id/7984916-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/0747532699-L.jpg'
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const livros = [
     autor: 'Rick Riordan',
     genero: 'Fantasia',
     descricao: 'Percy descobre que os deuses da mitologia grega são reais e que sua vida está prestes a mudar.',
-    capa: 'https://covers.openlibrary.org/b/id/8231856-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/0786838655-L.jpg'
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const livros = [
     autor: 'J. R. R. Tolkien',
     genero: 'Fantasia',
     descricao: 'Bilbo Bolseiro embarca em uma aventura inesperada por terras desconhecidas.',
-    capa: 'https://covers.openlibrary.org/b/id/6979861-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/054792822X-L.jpg'
   },
   {
     id: 5,
@@ -42,7 +42,7 @@ const livros = [
     autor: 'Jane Austen',
     genero: 'Romance',
     descricao: 'Uma história sobre relacionamentos, diferenças sociais e descobertas.',
-    capa: 'https://covers.openlibrary.org/b/id/8231857-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/0141439513-L.jpg'
   },
   {
     id: 6,
@@ -50,7 +50,7 @@ const livros = [
     autor: 'Arthur Conan Doyle',
     genero: 'Mistério',
     descricao: 'Acompanhe as investigações de um dos detetives mais conhecidos da literatura.',
-    capa: 'https://covers.openlibrary.org/b/id/8231991-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/014043907X-L.jpg'
   }
 ]
 
@@ -99,34 +99,21 @@ function LivroCard({ livro }) {
 // PÁGINA INICIAL
 function Inicio() {
   return (
-    <>
-      <section className="inicio">
-        <p>Bem-vindo à sua biblioteca virtual</p>
+    <section className="inicio">
+      <p>Bem-vindo à sua biblioteca virtual</p>
 
-        <h1>Descubra seu próximo personagem</h1>
+      <h1>Descubra seu próximo personagem</h1>
 
-        <p>
-          Encontre livros, explore novos mundos,
-          conecte-se com seus amigos e descubra
-          histórias que combinam com você.
-        </p>
+      <p>
+        Encontre livros, explore novos mundos,
+        conecte-se com seus amigos e descubra
+        histórias que combinam com você.
+      </p>
 
-        <Link to="/biblioteca" className="botao">
-          Descobrir livros
-        </Link>
-      </section>
-
-      <section className="conteudo">
-        <h2>Um mundo de histórias</h2>
-        <p>Explore nossa biblioteca e encontre sua próxima leitura.</p>
-
-        <div className="grade-livros">
-          {livros.slice(0, 3).map(livro => (
-            <LivroCard key={livro.id} livro={livro} />
-          ))}
-        </div>
-      </section>
-    </>
+      <Link to="/biblioteca" className="botao">
+        Descobrir livros
+      </Link>
+    </section>
   )
 }
 
