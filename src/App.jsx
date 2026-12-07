@@ -46,11 +46,11 @@ const livros = [
   },
   {
     id: 6,
-    titulo: 'Sherlock Holmes',
-    autor: 'Arthur Conan Doyle',
-    genero: 'Mistério',
-    descricao: 'Acompanhe as investigações de um dos detetives mais conhecidos da literatura.',
-    capa: 'https://covers.openlibrary.org/b/isbn/014043907X-L.jpg'
+    titulo: 'Jogos Vorazes',
+    autor: 'Suzanne Collins',
+    genero: 'Distopia',
+    descricao: 'Em uma sociedade dividida em distritos e controlada pela Capital, Katniss Everdeen se voluntaria para participar dos Jogos Vorazes no lugar de sua irmã. Sua jornada acaba questionando o poder e as injustiças de Panem.',
+    capa: 'https://covers.openlibrary.org/b/isbn/9788579800245-L.jpg'
   }
 ]
 
@@ -179,6 +179,7 @@ function Catalogo() {
         <option>Romance</option>
         <option>Mistério</option>
         <option>Ficção</option>
+        <option>Distopia</option>
       </select>
 
       <div className="grade-livros">
@@ -333,6 +334,7 @@ function Roleta() {
         <option>Romance</option>
         <option>Mistério</option>
         <option>Ficção</option>
+        <option>Distopia</option>
       </select>
 
       <button onClick={girar}>Girar roleta</button>
