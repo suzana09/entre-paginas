@@ -50,7 +50,7 @@ const livros = [
     autor: 'Suzanne Collins',
     genero: 'Distopia',
     descricao: 'Após vencerem os Jogos Vorazes, Katniss e Peeta percebem que sua vitória provocou mudanças em Panem. Enquanto a revolta cresce pelos distritos, o governo prepara novos desafios para os dois.',
-    capa:capa: 'https://covers.openlibrary.org/b/isbn/9786555321456-L.jpg'
+    capa: 'https://covers.openlibrary.org/b/isbn/9786555321456-L.jpg'
   }
 ]
 
