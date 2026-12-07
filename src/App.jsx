@@ -46,11 +46,11 @@ const livros = [
   },
   {
     id: 6,
-    titulo: 'Jogos Vorazes',
+    titulo: 'Em Chamas',
     autor: 'Suzanne Collins',
     genero: 'Distopia',
-    descricao: 'Em uma sociedade dividida em distritos e controlada pela Capital, Katniss Everdeen se voluntaria para participar dos Jogos Vorazes no lugar de sua irmã. Sua jornada acaba questionando o poder e as injustiças de Panem.',
-    capa: 'https://covers.openlibrary.org/b/isbn/9788579800245-L.jpg'
+    descricao: 'Após vencerem os Jogos Vorazes, Katniss e Peeta percebem que sua vitória provocou mudanças em Panem. Enquanto a revolta cresce pelos distritos, o governo prepara novos desafios para os dois.',
+    capa: 'https://covers.openlibrary.org/b/isbn/9788579800641-L.jpg'
   }
 ]
 
